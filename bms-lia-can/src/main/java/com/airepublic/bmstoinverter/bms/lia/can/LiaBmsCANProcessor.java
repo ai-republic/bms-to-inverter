@@ -204,9 +204,9 @@ public class LiaBmsCANProcessor extends BMS {
         // min cell voltage (0.1V)
         pack.minCellmV = receiveFrame.getShort() * 100;
         // max cell temperature (0.1K)
-        pack.tempMax = receiveFrame.getShort() - 273;
+        pack.tempMax = receiveFrame.getShort() - 2731;
         // min cell temperature (0.1K)
-        pack.tempMin = receiveFrame.getShort() - 273;
+        pack.tempMin = receiveFrame.getShort() - 2731;
     }
 
 
